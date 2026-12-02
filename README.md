@@ -2,7 +2,7 @@
 
 Коммерческий лендинг премиального мужского барбершопа, выполненный в эстетике европейского минимализма и редакционной типографики.
 
-**[Открыть живую демо-версию на GitHub Pages →]([https://github.io](https://shahidos1.github.io/noir-barber-studio/))**
+**[Открыть живую демо-версию на GitHub Pages →]([https://github.io](https://shahidos1.github.io/noir-barber-studio/)**
 
 ---
 
