@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="NOIR Barber Studio — премиальный барбершоп. Точный срез, тихая комната, запись по времени."
+    >
+    <title>NOIR Barber Studio</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C0C0B'/%3E%3Cpath fill='%23E7E1D6' d='M8 6h4l8 14V6h4v20h-4L12 12v14H8z'/%3E%3C/svg%3E"
+      type="image/svg+xml"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500&family=Syne:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="logo" href="#hero">
+          <span class="logo-name">NOIR</span>
+          <span class="logo-sub">Barber Studio</span>
+        </a>
+        <ul id="site-menu" class="site-menu">
+          <li><a href="#concept">Концепция</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#gallery">Работы</a></li>
+          <li><a href="#masters">Мастера</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="site-nav-actions">
+          <a class="button" href="#contacts">Запись</a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+            Меню
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-kicker">EST. 2014 · Москва</p>
+          <h1 class="hero-title" id="hero-title">
+            <span>Точный срез.</span>
+            <span class="is-quiet">Тихая комната.</span>
+            <span>Ничего лишнего.</span>
+          </h1>
+          <p class="hero-lead">
+            Приватная комната на одного гостя. Ручная стрижка и бритьё, без очереди и без лишнего шума.
+          </p>
+          <a class="button" href="#contacts">Записаться</a>
+        </div>
+        <figure class="hero-media">
+          <!-- 
+            Временное фото с Pexels. 
+            Для финальной версии замените src на: assets/images/hero.jpg 
+            Рекомендуемый размер: 1200×1800px (портретная ориентация)
+          -->
+          <img
+            src="assets/images/barber-chair.png?auto=compress&cs=tinysrgb&w=1600"
+            alt="Кожаное кресло у зеркала в тёмном интерьере барбершопа"
+            width="1200"
+            height="1800"
+          >
+        </figure>
+        <div class="hero-meta">
+          <p>Малая Никитская, 14</p>
+          <p>Ежедневно, 11:00–22:00</p>
+          <p><a href="tel:+74951201408">+7 495 120 14 08</a></p>
+        </div>
+      </section>
+
+      <section class="concept" id="concept" aria-labelledby="concept-title">
+        <div class="container">
+          <div class="concept-grid">
+            <div class="concept-header">
+              <p class="concept-kicker">Философия NOIR</p>
+              <h2 class="concept-title" id="concept-title">Тишина как часть сервиса</h2>
+            </div>
+            <div class="concept-body">
+              <p>
+                Каждый гость заходит в приватный кабинет, где работает один мастер. Никаких очередей, посторонних разговоров и спешки. Только ручная работа, точность движений и внимание к деталям.
+              </p>
+              <p>
+                Мы используем классические техники стрижки ножницами и опасной бритвой. Это медленнее, чем машинка, но результат держится дольше и выглядит естественнее.
+              </p>
+            </div>
+          </div>
+
+          <div class="concept-stats">
+            <div class="concept-stat">
+              <span class="concept-stat-value">1 гость</span>
+              <span class="concept-stat-label">в кабинете</span>
+            </div>
+            <div class="concept-stat">
+              <span class="concept-stat-value">60 мин</span>
+              <span class="concept-stat-label">на каждый визит</span>
+            </div>
+            <div class="concept-stat">
+              <span class="concept-stat-value">12 лет</span>
+              <span class="concept-stat-label">опыта мастеров</span>
+            </div>
+          </div>
+
+          <figure class="concept-media">
+            <img
+              src="assets/images/noir-barber-work-1600x900.jpg"
+              alt="Работа барбера с клиентом в тёмном интерьере студии"
+              width="1600"
+              height="900"
+            >
+          </figure>
+        </div>
+      </section>
+
+      <section class="services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="services-header">
+            <h2 class="services-title" id="services-title">Услуги</h2>
+          </div>
+
+          <div class="services-group">
+            <h3 class="services-group-title">Стрижки и укладка</h3>
+            <div class="services-list">
+              <div class="service-item">
+                <div class="service-name">Классическая стрижка</div>
+                <span class="service-duration">60 мин</span>
+                <span class="service-price">3 500 ₽</span>
+                <p class="service-desc">Ручная стрижка ножницами с укладкой</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Модельная стрижка</div>
+                <span class="service-duration">75 мин</span>
+                <span class="service-price">4 500 ₽</span>
+                <p class="service-desc">Сложная форма, текстурирование, укладка</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Укладка</div>
+                <span class="service-duration">20 мин</span>
+                <span class="service-price">1 200 ₽</span>
+                <p class="service-desc">Укладка феном и стайлинг</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-group">
+            <h3 class="services-group-title">Бритьё и борода</h3>
+            <div class="services-list">
+              <div class="service-item">
+                <div class="service-name">Королевское бритьё</div>
+                <span class="service-duration">45 мин</span>
+                <span class="service-price">3 000 ₽</span>
+                <p class="service-desc">Опасная бритва, горячие полотенца, уход</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Оформление бороды</div>
+                <span class="service-duration">40 мин</span>
+                <span class="service-price">2 500 ₽</span>
+                <p class="service-desc">Коррекция формы, окантовка, укладка</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Камуфляж седины</div>
+                <span class="service-duration">30 мин</span>
+                <span class="service-price">2 000 ₽</span>
+                <p class="service-desc">Деликатное тонирование натуральными тонами</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-group">
+            <h3 class="services-group-title">Комплексы и уход</h3>
+            <div class="services-list">
+              <div class="service-item">
+                <div class="service-name">Полный ритуал</div>
+                <span class="service-duration">120 мин</span>
+                <span class="service-price">7 500 ₽</span>
+                <p class="service-desc">Стрижка, бритьё, уход за кожей и волосами</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Экспресс-уход</div>
+                <span class="service-duration">30 мин</span>
+                <span class="service-price">1 800 ₽</span>
+                <p class="service-desc">Маска, массаж головы, укладка</p>
+              </div>
+              <div class="service-item">
+                <div class="service-name">Консультация стилиста</div>
+                <span class="service-duration">30 мин</span>
+                <span class="service-price">Бесплатно</span>
+                <p class="service-desc">Подбор формы стрижки и стиля</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-cta">
+            <a class="button" href="#contacts">Записаться на визит</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="works" id="gallery" aria-labelledby="works-title">
+        <div class="container">
+          <h2 id="works-title">Работы</h2>
+          <div class="works-grid">
+            <div class="work-item">
+              <img 
+                src="assets/images/works1.png?auto=compress&cs=tinysrgb&w=1200" 
+                alt="Мужская стрижка с подрезкой бритвой"
+              >
+              <div class="work-caption">Undercut с подбриванием</div>
+            </div>
+            <div class="work-item">
+              <img 
+                src="assets/images/works2.png?auto=compress&cs=tinysrgb&w=1200" 
+                alt="Мужское бритьё опасной бритвой"
+              >
+              <div class="work-caption">Королевское бритьё</div>
+            </div>
+            <div class="work-item">
+              <img 
+                src="assets/images/works3.png?auto=compress&cs=tinysrgb&w=1200" 
+                alt"Классическая мужская стрижка"
+              >
+              <div class="work-caption">Фейд и чёткий контур бороды</div>
+            </div>
+            <div class="work-item">
+              <img 
+                src="assets/images/works4.png?auto=compress&cs=tinysrgb&w=1200" 
+                alt="Оформление бороды и усов"
+              >
+              <div class="work-caption">Укладка и стайлинг</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="masters" id="masters" aria-labelledby="masters-title">
+        <div class="container">
+          <h2 id="masters-title">Мастера</h2>
+          <p class="masters-intro">
+            Наши мастера работают в своём ритме, с акцентом на ручные техники. Запишитесь к тому, чей почерк вам ближе.
+          </p>
+          <div class="masters-grid">
+            <div class="master">
+              <div class="master-portrait">
+                <img 
+                  src="assets/images/noir_master_1.png?auto=compress&cs=tinysrgb&w=800" 
+                  alt="Портрет мастера Олега"
+                  style="filter: grayscale(25%) contrast(1.05);"
+                >
+              </div>
+              <h3 class="master-name">Олег</h3>
+              <p class="master-specialty">Классические стрижки · 12 лет</p>
+              <p class="master-description">Работает японскими ножницами, предпочитает формы с естественными переходами.</p>
+              <a class="master-button" href="#contacts">Записаться к мастеру</a>
+            </div>
+            <div class="master">
+              <div class="master-portrait">
+                <img 
+                  src="assets/images/noir_master_2.png?auto=compress&cs=tinysrgb&w=800" 
+                  alt="Портрет мастера Ивана"
+                  style="filter: grayscale(25%) contrast(1.05);"
+                >
+              </div>
+              <h3 class="master-name">Иван</h3>
+              <p class="master-specialty">Бритьё и борода · 8 лет</p>
+              <p class="master-description">Специализируется на горячих полотенцах и корректной работе с опасной бритвой.</p>
+              <a class="master-button" href="#contacts">Записаться к мастеру</a>
+            </div>
+            <div class="master">
+              <div class="master-portrait">
+                <img 
+                  src="assets/images/noir_master_3.png?auto=compress&cs=tinysrgb&w=800" 
+                  alt="Портрет мастера Дмитрия"
+                  style="filter: grayscale(25%) contrast(1.05);"
+                >
+              </div>
+              <h3 class="master-name">Дмитрий</h3>
+              <p class="master-specialty">Сложные формы · 15 лет</p>
+              <p class="master-description">Создаёт структурные формы и работает с ножницами и бритвой одновременно.</p>
+              <a class="master-button" href="#contacts">Записаться к мастеру</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="advantages" aria-labelledby="advantages-title">
+        <div class="container">
+          <h2 id="advantages-title">Преимущества</h2>
+          <div class="advantages-grid">
+            <div class="advantage-item">
+              <span class="advantage-number">01</span>
+              <h3 class="advantage-title">Приватные комнаты</h3>
+              <p class="advantage-desc">Стрижка проходит в отдельном кабинете без посторонних глаз</p>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-number">02</span>
+              <h3 class="advantage-title">Работа ножницами</h3>
+              <p class="advantage-desc">Индивидуальная геометрия под форму головы и рост волос</p>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-number">03</span>
+              <h3 class="advantage-title">Косметика без отдушек</h3>
+              <p class="advantage-desc">Премиальные европейские составы без резкого парфюма</p>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-number">04</span>
+              <h3 class="advantage-title">Точный тайминг</h3>
+              <p class="advantage-desc">Запись без накладок и ожидания в очереди</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" aria-labelledby="contacts-title">
+        <div class="container">
+          <div class="contacts-grid">
+            <div class="contacts-info">
+              <h2 id="contacts-title">Ждём в студии</h2>
+              <p>Москва, Малая Никитская, 14</p>
+              <p>Ежедневно, 11:00–22:00</p>
+              <p><a href="tel:+74951201408">+7 495 120 14 08</a></p>
+              <button type="button" class="button" data-modal-open>Записаться онлайн</button>
+            </div>
+            <div class="contacts-map">
+              <p>Метро Баррикадная / Пушкинская · Вход со двора через арку</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <a class="logo" href="#hero">
+            <span class="logo-name">NOIR</span>
+            <span class="logo-sub">Barber Studio</span>
+          </a>
+          <div class="footer-links">
+            <a href="https://t.me/noirbarber" aria-label="Telegram">Telegram</a>
+            <a href="https://wa.me/74951201408" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+          <p class="footer-copyright">© 2026 NOIR BARBER STUDIO</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
