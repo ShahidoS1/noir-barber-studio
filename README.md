@@ -2,7 +2,7 @@
 
 Коммерческий лендинг премиального мужского барбершопа, выполненный в эстетике европейского минимализма и редакционной типографики.
 
-**[Открыть живую демо-версию на GitHub Pages →]([https://github.io](https://shahidos1.github.io/noir-barber-studio/)**
+**[Открыть живую демо-версию на GitHub Pages →]([https://github.io](https://shahidos1.github.io/noir-barber-studio/])**
 
 ---
 
@@ -45,13 +45,3 @@ noir-barber-studio/
 
 ---
 
-## Локальный запуск
-
-Проект не требует сборки или установки зависимостей:
-
-```bash
-git clone https://github.com
-cd noir-barber-studio
-```
-
-Откройте `index.html` в любом современном браузере или запустите через локальный сервер (например, **Live Server** в VS Code).
